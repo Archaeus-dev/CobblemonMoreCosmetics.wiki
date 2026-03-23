@@ -31,7 +31,7 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 
 <details>
 <summary>List of Available Pokémon Cosmetics</summary>
-----------------------------------------------------------------------\
+  
 Use the items listed beside the Pokémon to let them wear the cosmetic:
 
 - Steampunk Style Articuno - Copper Ingot
