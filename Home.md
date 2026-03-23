@@ -58,13 +58,15 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 
 **Winter Bundle 2025**
 
-Every cosmetic in this bundle is activated through putting a Snow Block in the cosmetic slot unless specified otherwise:
+Every cosmetic in this bundle:
+  - Is activated through putting a Snow Block in the cosmetic slot unless specified otherwise,
+  - Has an alternate color version activated through putting a Powder Snow Bucket in the cosmetic slot unless specified otherwise,
 
 - Ice Dragon Style Gardevoir 
 - Ice Raider Style Golisopod
 - Winter Style Greninja
 - Boundary Style Mewtwo
-- Aurora Style Ninetales - Star Sweet
+- Aurora Style Ninetales - Star Sweet/Nether Star for alternate color
 - Holiday Style Ninetales
 - Aurora Style Umbreon 
 - Holiday Style Vulpix 
