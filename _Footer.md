@@ -6,5 +6,5 @@ Languages:
 - [Português](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/P%C3%A1gina-inicial-%E2%80%90-Portugu%C3%AAs)
 - Français -
 - 简体/繁體中文 -
-- Bahasa Melayu -
+- [Bahasa Melayu](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/Laman-utama-%E2%80%90-Melayu)
  
