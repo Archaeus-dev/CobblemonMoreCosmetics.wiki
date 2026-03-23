@@ -30,9 +30,8 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 - For specific commands and the latest documentation, be sure to check the README.md in the pack!
 
 <details>
-<summary>List of Available Pokémon Cosmetics</summary>
+<summary>List of Available Pokémon Cosmetics (Use the items listed beside the Pokémon to let them wear the cosmetic:)</summary>
 <br>
-**Use the items listed beside the Pokémon to let them wear the cosmetic:**
 
 - Steampunk Style Articuno - Copper Ingot
 - Royal Style Carbink - King's Rock
