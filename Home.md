@@ -59,8 +59,7 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 **Winter Bundle 2025**
 
 Every cosmetic in this bundle:
-  > Is activated through putting a Snow Block in the cosmetic slot unless specified otherwise,
-  > Has an alternate color version activated through putting a Powder Snow Bucket in the cosmetic slot unless specified otherwise,
+  > Is activated through putting a Snow Block in the cosmetic slot unless specified otherwise, and has an alternate color version activated through putting a Powder Snow Bucket in the cosmetic slot unless specified otherwise,
 
 - Ice Dragon Style Gardevoir 
 - Ice Raider Style Golisopod
