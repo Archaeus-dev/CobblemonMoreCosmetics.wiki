@@ -5,6 +5,7 @@ Languages:
 - [Español](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/Inicio-%E2%80%90-Espa%C3%B1ol)
 - [Português](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/P%C3%A1gina-inicial-%E2%80%90-Portugu%C3%AAs)
 - [Français](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/Page-d'accueil-%E2%80%90-Fran%C3%A7ais)
-- 简体/繁體中文 -
+- [简体中文]
+- [繁體中文]
 - [Bahasa Melayu](https://github.com/Archaeus-dev/CobblemonMoreCosmetics/wiki/Laman-utama-%E2%80%90-Melayu)
  
