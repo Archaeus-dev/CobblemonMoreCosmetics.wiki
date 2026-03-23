@@ -2,4 +2,4 @@
 
 Esto es la página inicio de español por CobblemonMoreCosmetics. 
 
-Lista de cosméticos actualmente incluidos en el addon:
+Lista de cosméticos actualmente incluidos en esto addon:
