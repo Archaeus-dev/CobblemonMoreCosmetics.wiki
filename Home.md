@@ -21,12 +21,12 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 ## 📃 **Features**
 
 - Custom Cosmetics for Cobblemon
-  - Accessed through Vanilla/Cobblemon items
-  - Detailed texturing and modeling
-  - Exclusive animations for certain Pokémon
+  > Accessed through Vanilla/Cobblemon items
+  > Detailed texturing and modeling
+  > Exclusive animations for certain Pokémon
 - Trainer Cosmetics for your player character
-  - Currently hats only, but more are planned!
-  - Only obtainable through commands currently
+  > Currently hats only, but more are planned!
+  > Only obtainable through commands without the recipe pack
 - For specific commands and the latest documentation, be sure to check the README.md in the pack!
 
 <details>
@@ -59,8 +59,8 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 **Winter Bundle 2025**
 
 Every cosmetic in this bundle:
-  - Is activated through putting a Snow Block in the cosmetic slot unless specified otherwise,
-  - Has an alternate color version activated through putting a Powder Snow Bucket in the cosmetic slot unless specified otherwise,
+  > Is activated through putting a Snow Block in the cosmetic slot unless specified otherwise,
+  > Has an alternate color version activated through putting a Powder Snow Bucket in the cosmetic slot unless specified otherwise,
 
 - Ice Dragon Style Gardevoir 
 - Ice Raider Style Golisopod
