@@ -63,6 +63,7 @@ Every cosmetic in this bundle is activated through putting a Snow Block in the c
 - Ice Raider Style Golisopod
 - Winter Style Greninja
 - Boundary Style Mewtwo
+- Holiday Style Ninetales
 - Aurora Style Umbreon 
 - Holiday Style Vulpix 
 - Skier Style Weavile
