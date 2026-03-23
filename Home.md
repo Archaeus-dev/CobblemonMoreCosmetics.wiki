@@ -42,6 +42,7 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 - Legend Style Grumpig - Potato
 - Fighter Style Latios - Iron Ingot
 - Covert Style Lucario - Covert Cloak
+- Pawmi Style Mimikyu - Orange Wool
 - Cheerleader Style Minun - Lime Wool
 - Steampunk Style Moltres - Copper Ingot
 - Cheerleader Style Plusle - Pink Wool
@@ -57,12 +58,13 @@ As of CMC Release 1.1.2, the Recipe Pack is available to download as an optional
 
 **Winter Bundle 2025**
 
-Every cosmetic in this bundle is activated through putting a Snow Block in the cosmetic slot:
+Every cosmetic in this bundle is activated through putting a Snow Block in the cosmetic slot unless specified otherwise:
 
 - Ice Dragon Style Gardevoir 
 - Ice Raider Style Golisopod
 - Winter Style Greninja
 - Boundary Style Mewtwo
+- Aurora Style Ninetales - Star Sweet
 - Holiday Style Ninetales
 - Aurora Style Umbreon 
 - Holiday Style Vulpix 
@@ -76,7 +78,7 @@ Every cosmetic in this bundle is activated through putting a Snow Block in the c
 - Steampunk Style Ho-oh - Gold Ingot
 - Ghost Style Zoroark - Spell Tag
 
-**Valentine's Bundle 2026 (NEW)**
+**Valentine's Bundle 2026**
 
 Every cosmetic in this bundle is activated through putting a Love Sweet in the cosmetic slot:
 
